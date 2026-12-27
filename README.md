@@ -38,3 +38,9 @@ Automatyzacja oglądania wybranego kanału na **sweet.tv**: wybór domyślnego k
 3. Włącz **"Tryb programisty"** (*Developer mode*) w prawym górnym rogu.
 4. Jeśli aktualizujesz starszą wersję, kliknij ikonę odświeżenia 🔄 na kafelku wtyczki (lub usuń ją i kliknij **"Załaduj rozpakowane"** / *Load unpacked* wskazując folder z `manifest.json`).
 5. Kliknij ikonę wtyczki na pasku Chrome, wybierz domyślny kanał i zapisz!
+
+## Screenshot
+
+<img width="466" height="760" alt="210100" src="https://github.com/user-attachments/assets/8c1fbdc2-367e-420f-9658-168efd5c07db" />
+
+
